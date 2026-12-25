@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the repository and the associated article."
+title: "Code for: From global targets to local inequalities: a subnational analysis of reproductive, maternal, newborn and child health coverage and mortality in Mozambique"
+type: software
+authors:
+  - family-names: Li
+    given-names: Qin
+  - family-names: Ao
+    given-names: Lu
+  - family-names: Kanduma
+    given-names: Elsa
+  - family-names: Chen
+    given-names: Shanquan
+  - family-names: Wang
+    given-names: Haijun
+  - family-names: Ramiro
+    given-names: Isaías
+  - family-names: Pan
+    given-names: Jay
+version: 1.0.0
+date-released: "2026-12-25"
+license: MIT
+keywords:
+  - Mozambique
+  - reproductive, maternal, newborn and child health
+  - composite coverage index
+  - Bayesian beta regression
+  - health inequality
+  - Relative Index of Inequality
+  - Slope Index of Inequality
+  - leave-one-survey-out validation
